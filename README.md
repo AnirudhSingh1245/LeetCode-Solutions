@@ -179,6 +179,7 @@ LeetCode problem statements and other content belong to their respective owners.
 | [0283-move-zeroes](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 ## Binary Search
 |  |
 | ------- |
@@ -215,6 +216,7 @@ LeetCode problem statements and other content belong to their respective owners.
 | [0242-valid-anagram](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0709-to-lower-case](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0709-to-lower-case) |
 | [1859-sorting-the-sentence](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/1859-sorting-the-sentence) |
 ## Trie
@@ -225,6 +227,7 @@ LeetCode problem statements and other content belong to their respective owners.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0392-is-subsequence](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
