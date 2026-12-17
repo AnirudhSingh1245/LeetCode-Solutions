@@ -182,6 +182,7 @@ LeetCode problem statements and other content belong to their respective owners.
 | [0344-reverse-string](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [1768-merge-strings-alternately](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
 ## Binary Search
 |  |
 | ------- |
@@ -221,6 +222,7 @@ LeetCode problem statements and other content belong to their respective owners.
 | [0389-find-the-difference](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0709-to-lower-case](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/0709-to-lower-case) |
+| [1768-merge-strings-alternately](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
 | [1859-sorting-the-sentence](https://github.com/AnirudhSingh1245/LeetCode-Solutions/tree/master/1859-sorting-the-sentence) |
 ## Trie
 |  |
